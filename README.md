@@ -39,6 +39,13 @@ de cores e WCAG da disciplina de Desenvolvimento de Interfaces (CEUB, 2026/2) e 
 | `js/contato.js` | O formulário: preenche pelo endereço, mostra o erro embaixo do campo assim que a pessoa sai dele (a frase é a do navegador, no idioma de quem visita), monta o quadro “Sua saída” e confirma o que foi preenchido (o site é estático, nada é enviado) |
 | `js/contraste.js` | O “Teste as cores” da página Sobre, com a fórmula de contraste da WCAG 2.2 |
 
+## As fotos (4/11/2026)
+
+111 das 114 espécies, 8 das 11 paisagens e os 3 parques das Expedições têm foto real do Wikimedia Commons, só com
+licença CC0, CC BY, CC BY-SA ou domínio público, de bicho livre e com a espécie conferida olhando cada foto. O autor e
+a licença aparecem na ficha e em `img/especies/creditos.json` e `img/paisagens/creditos.json`. Ficaram sem foto, por não
+haver uma livre e segura: a sempre-viva, a piranha, o capim-flecha, o parque de cerrado, o cerradão e a mata de galeria.
+
 ## Guia do cerrado (31/10/2026)
 
 Pedido de 31/10: “o site mais completo sobre o cerrado do mundo”, em português primeiro. O site passa a ser um guia do
