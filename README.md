@@ -184,3 +184,7 @@ espécie?, quando acontece?, as palavras do Cerrado), um cartaz com os números 
 guia já diz (as pistas das fichas, o Mês a mês e o glossário), com o botão “Imprimir tudo” (`js/escola.js`); na
 impressão, cada folha vai numa página, sem menu nem rodapé. O Aprender e o rodapé levam a ela.
 
+## Licença
+
+PolyForm Noncommercial 1.0.0 (`LICENSE.md`): o código pode ser lido, estudado e alterado para fins não comerciais;
+uso comercial só com autorização por escrito.
